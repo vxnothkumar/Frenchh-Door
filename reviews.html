@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The French Door </title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Indulge in a premium culinary journey at French Door Cafe & Boulangerie. Handcrafted artisan coffee, golden croissants, and luxury pastries served in an atmosphere of refined elegance. Book your table today.">
+    <meta name="keywords" content="luxury cafe, premium bakery, artisan coffee, french pastries, croissant, espresso bar, table reservation, fine desserts">
+    <meta name="author" content="French Door">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="French Door | Premium Cafe & Boulangerie">
+    <meta property="og:description" content="Indulge in handcrafted artisan coffee and luxury pastries. Experience refinement at French Door.">
+    <meta property="og:image" content="download (1).jpg">
+    <meta property="og:url" content="./">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Modern Premium Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+            <div class="logo-animation">
+                <span class="logo-word-1">The French   </span><span class="logo-word-2">Door</span>
+            </div>
+            <div class="preloader-line-container">
+                <div class="preloader-line"></div>
+            </div>
+            <div class="preloader-percentage">0%</div>
+        </div>
+    </div>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <!-- Sticky Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo-brand" id="navLogo">
+                <span class="accent-text">French </span> Door
+            </a>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="menu.html" class="nav-link">Menu</a></li>
+                <li><a href="featured.html" class="nav-link">Featured</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="reviews.html" class="nav-link active">Reviews</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="nav-btn-wrapper">
+                    <a href="reservation.html" class="nav-btn">Reserve a Table</a>
+                </li>
+            </ul>
+            
+            <div class="nav-actions">
+                <div class="currency-wrapper">
+                    <i class="fa-solid fa-globe currency-icon"></i>
+                    <select id="currencySelector" class="currency-select">
+                        <option value="USD">USD $</option>
+                        <option value="EUR">EUR €</option>
+                        <option value="GBP">GBP £</option>
+                        <option value="INR">INR ₹</option>
+                        <option value="JPY">JPY ¥</option>
+                    </select>
+                </div>
+                
+                <!-- Cart Toggle Button -->
+                <button class="cart-toggle-btn" id="cartToggle" aria-label="Open Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Dark/Light Mode">
+                    <i class="fa-solid fa-moon dark-icon"></i>
+                    <i class="fa-solid fa-sun light-icon"></i>
+                </button>
+                
+                <!-- Mobile Hamburger Button -->
+                <button class="hamburger" id="hamburger" aria-label="Toggle Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <!-- Testimonials Section -->
+    <section class="testimonials-section section-padding" id="testimonials">
+        <div class="container">
+            <div class="section-header scroll-reveal fade-up">
+                <span class="section-tag">Guest Experiences</span>
+                <h2 class="section-title">Whispers Of Devotion</h2>
+                <p class="section-subtitle">Real experiences shared by our esteemed guests.</p>
+            </div>
+            
+            <div class="testimonials-slider-container scroll-reveal fade-up">
+                <div class="testimonials-slider" id="testimonialSlider">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide active glass-card">
+                        <div class="testi-quotes"><i class="fa-solid fa-quote-left"></i></div>
+                        <p class="testi-text">"The Triple Butter Croissant literally melts in your mouth with an explosive buttery crunch. Sieve that together with their Gold Dust Maple Latte, and you have pure culinary art. The space is design-forward and extremely elegant."</p>
+                        <div class="testi-reviewer">
+                            <div class="reviewer-info">
+                                <h4 class="reviewer-name">Lady Victoria Sterling</h4>
+                                <span class="reviewer-title">Food & Travel Columnist</span>
+                            </div>
+                            <div class="reviewer-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide glass-card">
+                        <div class="testi-quotes"><i class="fa-solid fa-quote-left"></i></div>
+                        <p class="testi-text">"For anyone who takes coffee brewing chemistry seriously, French Door is a must visit. Their Panama Geisha Siphon cold brew is pure floral nectar. The level of care that goes into mineral water calibration is unparalleled."</p>
+                        <div class="testi-reviewer">
+                            <div class="reviewer-info">
+                                <h4 class="reviewer-name">Marcus Aurelius Vance</h4>
+                                <span class="reviewer-title">SCA Quality Rader & Roaster</span>
+                            </div>
+                            <div class="reviewer-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide glass-card">
+                        <div class="testi-quotes"><i class="fa-solid fa-quote-left"></i></div>
+                        <p class="testi-text">"Celebrating my birthday with their Valrhona Truffle Gateau was spectacular. Beyond the visual beauty of the cake with Grand Marnier infusions, the texture was rich yet incredibly light. A masterclass in pastry arts."</p>
+                        <div class="testi-reviewer">
+                            <div class="reviewer-info">
+                                <h4 class="reviewer-name">Clara Montesque</h4>
+                                <span class="reviewer-title">Luxury Brand Consultant</span>
+                            </div>
+                            <div class="reviewer-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial Navigation Dots -->
+                <div class="testimonials-dots" id="testimonialDots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                    <span class="dot" data-index="2"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo"><span class="accent-text">The</span> French Door</a>
+                    <p class="footer-tagline">Crafting moments of pure, luxury culinary devotion. Bakers and Roasters of world-class single origins and AOP-certified pastries.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>The French Door</h4>
+                    <ul>
+                        <li><a href="about.html">Our Legacy</a></li>
+                        <li><a href="menu.html">Menu Canvas</a></li>
+                        <li><a href="featured.html">Featured Selection</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Reservations</h4>
+                    <ul>
+                        <li><a href="reservation.html">Book Table</a></li>
+                        <li><a href="reservation.html">Private Occasions</a></li>
+                        <li><a href="about.html">Chemistry & Quality</a></li>
+                        <li><a href="reviews.html">Guest Whispers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter Subscription</h4>
+                    <p>Subscribe to receive news on rare micro-lot espresso releases and exclusive bakery tastings.</p>
+                    <form id="newsletterForm" class="newsletter-form" novalidate>
+                        <div class="newsletter-input-box">
+                            <input type="email" id="newsEmail" placeholder="Enter your email" required>
+                            <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+                        </div>
+                        <span class="news-status" id="newsStatus"></span>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 French Door Luxury Cafe & Boulangerie. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Cart Sidebar Drawer -->
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-drawer-overlay" id="cartOverlay"></div>
+        <div class="cart-drawer-content glass-card">
+            <div class="cart-drawer-header">
+                <h3>Your Cart</h3>
+                <button class="cart-close-btn" id="cartCloseBtn" aria-label="Close Cart">&times;</button>
+            </div>
+            <div class="cart-drawer-items" id="cartItemsList">
+                <!-- Dynamic Items Go Here -->
+                <div class="cart-empty-message">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <p>Your cart is empty</p>
+                </div>
+            </div>
+            <div class="cart-drawer-footer">
+                <div class="cart-total-row">
+                    <span>Total:</span>
+                    <span id="cartTotalValue">$0.00</span>
+                </div>
+                <button class="btn-primary cart-checkout-btn" id="cartCheckoutBtn">Checkout Order</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>

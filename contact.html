@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The French Door </title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Indulge in a premium culinary journey at French Door Cafe & Boulangerie. Handcrafted artisan coffee, golden croissants, and luxury pastries served in an atmosphere of refined elegance. Book your table today.">
+    <meta name="keywords" content="luxury cafe, premium bakery, artisan coffee, french pastries, croissant, espresso bar, table reservation, fine desserts">
+    <meta name="author" content="French Door">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="French Door | Premium Cafe & Boulangerie">
+    <meta property="og:description" content="Indulge in handcrafted artisan coffee and luxury pastries. Experience refinement at French Door.">
+    <meta property="og:image" content="download (1).jpg">
+    <meta property="og:url" content="./">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Modern Premium Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+            <div class="logo-animation">
+                <span class="logo-word-1">The French   </span><span class="logo-word-2">Door</span>
+            </div>
+            <div class="preloader-line-container">
+                <div class="preloader-line"></div>
+            </div>
+            <div class="preloader-percentage">0%</div>
+        </div>
+    </div>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <!-- Sticky Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo-brand" id="navLogo">
+                <span class="accent-text">French </span> Door
+            </a>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="menu.html" class="nav-link">Menu</a></li>
+                <li><a href="featured.html" class="nav-link">Featured</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="reviews.html" class="nav-link">Reviews</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                <li class="nav-btn-wrapper">
+                    <a href="reservation.html" class="nav-btn">Reserve a Table</a>
+                </li>
+            </ul>
+            
+            <div class="nav-actions">
+                <div class="currency-wrapper">
+                    <i class="fa-solid fa-globe currency-icon"></i>
+                    <select id="currencySelector" class="currency-select">
+                        <option value="USD">USD $</option>
+                        <option value="EUR">EUR €</option>
+                        <option value="GBP">GBP £</option>
+                        <option value="INR">INR ₹</option>
+                        <option value="JPY">JPY ¥</option>
+                    </select>
+                </div>
+                
+                <!-- Cart Toggle Button -->
+                <button class="cart-toggle-btn" id="cartToggle" aria-label="Open Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Dark/Light Mode">
+                    <i class="fa-solid fa-moon dark-icon"></i>
+                    <i class="fa-solid fa-sun light-icon"></i>
+                </button>
+                
+                <!-- Mobile Hamburger Button -->
+                <button class="hamburger" id="hamburger" aria-label="Toggle Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <!-- Contact & Map Section -->
+    <section class="contact-section section-padding" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info-pane scroll-reveal fade-right">
+                    <span class="section-tag">Locate Us</span>
+                    <h2 class="section-title">The French Doors</h2>
+                    <p class="contact-description">Step inside and explore our physical spaces. For general queries, catering bookings, or media collaborations, reach out via phone or email.</p>
+                    
+                    <div class="contact-details-list">
+                        <div class="contact-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <h5>Address</h5>
+                                <p>102, West Bashyakaralu Road, Vincent Colony, R.S. Puram, Coimbatore, Tamil Nadu 641002</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <h5>Concierge Desk</h5>
+                                <p>+33 (1) 4268-5500 <br> <span class="avail">Mon - Sun | 08:00 AM - 09:00 PM</span></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <h5>General Queries</h5>
+                                <p>thefrenchdoorindia@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links-container">
+                        <h5>Follow Our Roastery & Bakery Log</h5>
+                        <div class="social-icons">
+                            <a href="https://www.instagram.com/thefrenchdoorindia" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="https://wa.me/917094454044" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                            <a href="https://www.facebook.com/p/The-French-Door100064128753775/" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-map-pane scroll-reveal fade-left">
+                    <!-- Map Placeholder / Interactive Toggle -->
+                    <div class="map-container glass-card" style="cursor: pointer;" onclick="this.outerHTML = '<div class=\'map-container glass-card\' style=\'padding: 0; overflow: hidden; position: relative; min-height: 400px; border-radius: 8px;\'><iframe width=\'100%\' height=\'100%\' style=\'border:0; position: absolute; top:0; left:0; border-radius: 8px;\' loading=\'lazy\' allowfullscreen referrerpolicy=\'no-referrer-when-downgrade\' src=\'https://maps.google.com/maps?q=102,+West+Bashyakaralu+Road,+Vincent+Colony,+R.S.+Puram,+Coimbatore,+Tamil+Nadu+641002&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed\'></iframe></div>'">
+                        <div class="map-inner-glow"></div>
+                        <div class="map-marker-pin animate-bounce">
+                            <i class="fa-solid fa-location-dot marker-icon"></i>
+                            <div class="pin-pulse"></div>
+                        </div>
+                        <div class="map-address-overlay glass-card" style="pointer-events: none;">
+                            <h6>French Door Coimbatore</h6>
+                            <p>102, West Bashyakaralu Road</p>
+                            <span class="map-link">Click to View Map <i class="fa-solid fa-location-arrow"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo"><span class="accent-text">The</span> French Door</a>
+                    <p class="footer-tagline">Crafting moments of pure, luxury culinary devotion. Bakers and Roasters of world-class single origins and AOP-certified pastries.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>The French Door</h4>
+                    <ul>
+                        <li><a href="about.html">Our Legacy</a></li>
+                        <li><a href="menu.html">Menu Canvas</a></li>
+                        <li><a href="featured.html">Featured Selection</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Reservations</h4>
+                    <ul>
+                        <li><a href="reservation.html">Book Table</a></li>
+                        <li><a href="reservation.html">Private Occasions</a></li>
+                        <li><a href="about.html">Chemistry & Quality</a></li>
+                        <li><a href="reviews.html">Guest Whispers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter Subscription</h4>
+                    <p>Subscribe to receive news on rare micro-lot espresso releases and exclusive bakery tastings.</p>
+                    <form id="newsletterForm" class="newsletter-form" novalidate>
+                        <div class="newsletter-input-box">
+                            <input type="email" id="newsEmail" placeholder="Enter your email" required>
+                            <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+                        </div>
+                        <span class="news-status" id="newsStatus"></span>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 French Door Luxury Cafe & Boulangerie. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Cart Sidebar Drawer -->
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-drawer-overlay" id="cartOverlay"></div>
+        <div class="cart-drawer-content glass-card">
+            <div class="cart-drawer-header">
+                <h3>Your Cart</h3>
+                <button class="cart-close-btn" id="cartCloseBtn" aria-label="Close Cart">&times;</button>
+            </div>
+            <div class="cart-drawer-items" id="cartItemsList">
+                <!-- Dynamic Items Go Here -->
+                <div class="cart-empty-message">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <p>Your cart is empty</p>
+                </div>
+            </div>
+            <div class="cart-drawer-footer">
+                <div class="cart-total-row">
+                    <span>Total:</span>
+                    <span id="cartTotalValue">$0.00</span>
+                </div>
+                <button class="btn-primary cart-checkout-btn" id="cartCheckoutBtn">Checkout Order</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>

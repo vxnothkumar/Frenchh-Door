@@ -1,0 +1,1211 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The French Door </title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Indulge in a premium culinary journey at French Door Cafe & Boulangerie. Handcrafted artisan coffee, golden croissants, and luxury pastries served in an atmosphere of refined elegance. Book your table today.">
+    <meta name="keywords" content="luxury cafe, premium bakery, artisan coffee, french pastries, croissant, espresso bar, table reservation, fine desserts">
+    <meta name="author" content="French Door">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="French Door | Premium Cafe & Boulangerie">
+    <meta property="og:description" content="Indulge in handcrafted artisan coffee and luxury pastries. Experience refinement at French Door.">
+    <meta property="og:image" content="download (1).jpg">
+    <meta property="og:url" content="./">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Modern Premium Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+            <div class="logo-animation">
+                <span class="logo-word-1">The French   </span><span class="logo-word-2">Door</span>
+            </div>
+            <div class="preloader-line-container">
+                <div class="preloader-line"></div>
+            </div>
+            <div class="preloader-percentage">0%</div>
+        </div>
+    </div>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <!-- Sticky Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo-brand" id="navLogo">
+                <span class="accent-text">French </span> Door
+            </a>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="menu.html" class="nav-link active">Menu</a></li>
+                <li><a href="featured.html" class="nav-link">Featured</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="reviews.html" class="nav-link">Reviews</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="nav-btn-wrapper">
+                    <a href="reservation.html" class="nav-btn">Reserve a Table</a>
+                </li>
+            </ul>
+            
+            <div class="nav-actions">
+                <div class="currency-wrapper">
+                    <i class="fa-solid fa-globe currency-icon"></i>
+                    <select id="currencySelector" class="currency-select">
+                        <option value="USD">USD $</option>
+                        <option value="EUR">EUR €</option>
+                        <option value="GBP">GBP £</option>
+                        <option value="INR">INR ₹</option>
+                        <option value="JPY">JPY ¥</option>
+                    </select>
+                </div>
+                
+                <!-- Cart Toggle Button -->
+                <button class="cart-toggle-btn" id="cartToggle" aria-label="Open Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Dark/Light Mode">
+                    <i class="fa-solid fa-moon dark-icon"></i>
+                    <i class="fa-solid fa-sun light-icon"></i>
+                </button>
+                
+                <!-- Mobile Hamburger Button -->
+                <button class="hamburger" id="hamburger" aria-label="Toggle Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <!-- Special Menu Section -->
+    <section class="menu-section section-padding" id="menu">
+        <div class="container">
+            <div class="section-header scroll-reveal fade-up">
+                <span class="section-tag">seasonal favorites</span>
+                <h2 class="section-title">Inspired By Nature</h2>  
+            </div>
+            
+            <!-- Menu Filtering Tabs -->
+            <div class="menu-tabs scroll-reveal fade-up">
+                <button class="menu-tab-btn active" data-category="all">All Specialties</button>
+                <button class="menu-tab-btn" data-category="coffee">Signature Coffee & Tea</button>
+                <button class="menu-tab-btn" data-category="cakes">Luxury Cakes</button>
+                <button class="menu-tab-btn" data-category="pastries">Fine Pastries</button>
+                <button class="menu-tab-btn" data-category="soups">Soups</button>
+                <button class="menu-tab-btn" data-category="salads">Salads</button>
+                <button class="menu-tab-btn" data-category="pizza-burger">Pizza & Burger</button>
+                <button class="menu-tab-btn" data-category="juices">Juices</button>
+            </div>
+            
+            <!-- Menu Grid -->
+            <div class="menu-grid" id="menuGrid">
+                
+                <!-- Menu Item 1 (Coffee) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="coffee">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=600&auto=format&fit=crop" alt="Signature Latte art at French Door" class="menu-item-img">
+                        <div class="menu-item-badge">Bestseller</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Cappuccino</h3>
+                            <span class="menu-item-price" data-price="0.53">$0.53</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(4.9)</span>
+                        </div>
+                        <p class="menu-item-desc">Double espresso extracted over premium maple sap, steamed organic oat milk, dusted with 24k edible gold dust.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item 2 (Pastry) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="pastries">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=600&auto=format&fit=crop" alt="French Door croissants" class="menu-item-img">
+                        <div class="menu-item-badge">Freshly Baked</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Triple Butter Laminated Croissant</h3>
+                            <span class="menu-item-price" data-price="0.48">$0.48</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(5.0)</span>
+                        </div>
+                        <p class="menu-item-desc">72-hour cold fermented dough, layered with imported AOP French butter for unmatched flakiness.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Pastry - Puff Pastry) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="pastries">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1530610476181-d83430b64dcd?q=80&w=600&auto=format&fit=crop" alt="Golden Puff Pastry at French Door" class="menu-item-img">
+                        <div class="menu-item-badge">Freshly Baked</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Puff Pastry</h3>
+                            <span class="menu-item-price" data-price="0.42">$0.42</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(4.9)</span>
+                        </div>
+                        <p class="menu-item-desc">Light and airy hand-laminated puff pastry, golden-baked to perfection with a delicate, buttery shatter in every bite.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Pastry - Cookies) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="pastries">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?q=80&w=600&auto=format&fit=crop" alt="Artisan Cookies at French Door" class="menu-item-img">
+                        <div class="menu-item-badge">Bestseller</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Cookies</h3>
+                            <span class="menu-item-price" data-price="0.48">$0.48</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span class="rating-text">(4.7)</span>
+                        </div>
+                        <p class="menu-item-desc">Chunky artisan cookies loaded with Belgian dark chocolate chips, slow-baked for a crispy edge and soft, gooey center.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Pastry - Muffin) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="pastries">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1607958996333-41aef7caefaa?q=80&w=600&auto=format&fit=crop" alt="Fresh Blueberry Muffin at French Door" class="menu-item-img">
+                        <div class="menu-item-badge">Morning Favorite</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Muffin</h3>
+                            <span class="menu-item-price" data-price="0.26">$0.26</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(4.8)</span>
+                        </div>
+                        <p class="menu-item-desc">Fluffy, dome-topped muffin bursting with fresh wild blueberries, finished with a golden crumble streusel topping.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item 3 (Cakes) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="cakes">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=600&auto=format&fit=crop" alt="Valrhona Truffle Gateau" class="menu-item-img">
+                        <div class="menu-item-badge">Chef's Signature</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Chocolate Cake</h3>
+                            <span class="menu-item-price" data-price="2.37">$2.37</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span class="rating-text">(4.8)</span>
+                        </div>
+                        <p class="menu-item-desc">Decadent layers of sponge cake with dark Valrhona chocolate ganache, infused with Grand Marnier.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item 4 (Coffee) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="coffee">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?q=80&w=600&auto=format&fit=crop" alt="Rose Pistachio Flat White" class="menu-item-img">
+                        <div class="menu-item-badge">Specialty</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Iced Coffee</h3>
+                            <span class="menu-item-price" data-price="0.67">$0.67</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(4.9)</span>
+                        </div>
+                        <p class="menu-item-desc">Single-origin Ethiopian espresso infused with custom-made organic rose water and pistachio reduction milk.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item 4.1 (Coffee) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="coffee">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?q=80&w=600&auto=format&fit=crop" alt="Double Shot Espresso" class="menu-item-img">
+                        <div class="menu-item-badge">Classic</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Double Espresso</h3>
+                            <span class="menu-item-price" data-price="0.57">$0.57</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(5.0)</span>
+                        </div>
+                        <p class="menu-item-desc">A bold and intense double shot of our premium espresso, crafted for true coffee lovers.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item 4.2 (Coffee) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="coffee">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=600&auto=format&fit=crop" alt="Single Espresso Shot" class="menu-item-img">
+                        <div class="menu-item-badge">Classic</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Single Espresso</h3>
+                            <span class="menu-item-price" data-price="0.47">$0.47</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span class="rating-text">(4.8)</span>
+                        </div>
+                        <p class="menu-item-desc">A perfectly extracted single shot of our house espresso, delivering rich crema and intense flavor.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item 11 (Tea) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="coffee">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?q=80&w=600&auto=format&fit=crop" alt="Classic Ice Tea" class="menu-item-img">
+                        <div class="menu-item-badge">Refreshing</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Classic Iced Tea</h3>
+                            <span class="menu-item-price" data-price="0.59">$0.59</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span class="rating-text">(4.6)</span>
+                        </div>
+                        <p class="menu-item-desc">Premium black tea brewed fresh and served over ice, lightly sweetened to perfection.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item 12 (Tea) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="coffee">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?q=80&w=600&auto=format&fit=crop" alt="Fresh Lemon Tea" class="menu-item-img">
+                        <div class="menu-item-badge">Citrus Zest</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Fresh Lemon Tea</h3>
+                            <span class="menu-item-price" data-price="0.67">$0.67</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(4.8)</span>
+                        </div>
+                        <p class="menu-item-desc">A revitalizing blend of brewed tea and freshly squeezed lemons with a hint of mint.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item 5 (Cakes) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="cakes">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?q=80&w=600&auto=format&fit=crop" alt="Blueberry cup cake" class="menu-item-img">
+                        <div class="menu-item-badge">Limited</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Blueberry cup cake</h3>
+                            <span class="menu-item-price" data-price="1.72">$1.72</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(5.0)</span>
+                        </div>
+                        <p class="menu-item-desc">Cruffin structure filled with burnt butter salted caramel cream, topped with roasted candied pecans.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item 6 (Cakes) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="cakes">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1519869325930-281384150729?q=80&w=600&auto=format&fit=crop" alt="White Chocolate Raspberry Tart" class="menu-item-img">
+                        <div class="menu-item-badge">Trending</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">White Chocolate Raspberry Tart</h3>
+                            <span class="menu-item-price" data-price="2.19">$2.19</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span class="rating-text">(4.7)</span>
+                        </div>
+                        <p class="menu-item-desc">Sweet shortcrust pastry filled with house-made fresh raspberry coulis and smooth white chocolate mousse.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Cakes) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="cakes">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=600&auto=format&fit=crop" alt="Serradura" class="menu-item-img">
+                        <div class="menu-item-badge">New Addition</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Serradura</h3>
+                            <span class="menu-item-price" data-price="2.30">$2.30</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(5.0)</span>
+                        </div>
+                        <p class="menu-item-desc">Classic Portuguese sawdust pudding featuring layers of lightly whipped vanilla cream and finely crushed Marie biscuits.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Cakes) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="cakes">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1542826438-bd32f43d626f?q=80&w=600&auto=format&fit=crop" alt="Signature Red Velvet" class="menu-item-img">
+                        <div class="menu-item-badge">Luxury Edition</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Signature Red Velvet</h3>
+                            <span class="menu-item-price" data-price="1.91">$1.91</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span class="rating-text">(4.9)</span>
+                        </div>
+                        <p class="menu-item-desc">Luxurious red velvet sponge layered with smooth Madagascar vanilla cream cheese frosting.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Cakes) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="cakes">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?q=80&w=600&auto=format&fit=crop" alt="Pistachio Rose Water Cake" class="menu-item-img">
+                        <div class="menu-item-badge">Chef's Special</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Pistachio Rose Water Cake</h3>
+                            <span class="menu-item-price" data-price="2.06">$2.06</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(5.0)</span>
+                        </div>
+                        <p class="menu-item-desc">Delicate pistachio sponge infused with organic rose water and layered with light mascarpone cream.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item 7 (Soup) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="soups">
+                    <div class="menu-img-wrapper">
+                        <img src="images/french_onion_soup.png" alt="Classic French Onion Soup" class="menu-item-img">
+                        <div class="menu-item-badge">Warm & Comforting</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Classic French Onion Soup</h3>
+                            <span class="menu-item-price" data-price="1.551973">₹129</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span class="rating-text">(4.8)</span>
+                        </div>
+                        <p class="menu-item-desc">Rich beef broth, caramelized onions, topped with gruyère cheese croutons baked to perfection.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Soup) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="soups">
+                    <div class="menu-img-wrapper">
+                        <img src="images/roasted_pumpkin_soup.png" alt="Roasted Pumpkin Soup" class="menu-item-img">
+                        <div class="menu-item-badge">Seasonal Special</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Roasted Pumpkin Soup</h3>
+                            <span class="menu-item-price" data-price="1.792589">₹149</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(4.9)</span>
+                        </div>
+                        <p class="menu-item-desc">Creamy roasted pumpkin blended with autumn spices, served with toasted pumpkin seeds and a swirl of cream.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Soup) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="soups">
+                    <div class="menu-img-wrapper">
+                        <img src="images/vegetarian_tortilla_soup.png" alt="Vegetarian Tortilla Soup" class="menu-item-img">
+                        <div class="menu-item-badge">Healthy</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Vegetarian Tortilla Soup</h3>
+                            <span class="menu-item-price" data-price="1.672281">₹139</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span class="rating-text">(4.7)</span>
+                        </div>
+                        <p class="menu-item-desc">A hearty tomato and black bean base, garnished with crispy tortilla strips, avocado, and fresh cilantro.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Soup) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="soups">
+                    <div class="menu-img-wrapper">
+                        <img src="images/chicken_tortilla_soup.png" alt="Chicken Tortilla Soup" class="menu-item-img">
+                        <div class="menu-item-badge">Chef's Choice</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Chicken Tortilla Soup</h3>
+                            <span class="menu-item-price" data-price="1.912897">₹159</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(4.8)</span>
+                        </div>
+                        <p class="menu-item-desc">Shredded tender chicken breast in a spicy tomato-chili broth, topped with sour cream, jalapeños, and crispy corn tortilla strips.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Soup - Paneer Soup) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="soups">
+                    <div class="menu-img-wrapper">
+                        <img src="images/paneer_soup.png" alt="Creamy Paneer Soup" class="menu-item-img">
+                        <div class="menu-item-badge">New Addition</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Paneer Soup</h3>
+                            <span class="menu-item-price" data-price="1.792589">₹149</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span class="rating-text">(4.7)</span>
+                        </div>
+                        <p class="menu-item-desc">Velvety smooth paneer blended into a creamy spiced broth with aromatic herbs, garnished with fresh cream and paneer cubes.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Soup - Mushroom Soup) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="soups">
+                    <div class="menu-img-wrapper">
+                        <img src="images/mushroom_soup.png" alt="Creamy Mushroom Soup" class="menu-item-img">
+                        <div class="menu-item-badge">Warm & Comforting</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Mushroom Soup</h3>
+                            <span class="menu-item-price" data-price="2.033205">₹169</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(4.9)</span>
+                        </div>
+                        <p class="menu-item-desc">Rich and earthy wild mushroom blend slow-simmered with fresh thyme, finished with a swirl of cream and cracked black pepper.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item 8 (Salad) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="salads">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=600&auto=format&fit=crop" alt="Niçoise Salad" class="menu-item-img">
+                        <div class="menu-item-badge">Fresh</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Niçoise Salad</h3>
+                            <span class="menu-item-price" data-price="0.661694">₹55</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(4.9)</span>
+                        </div>
+                        <p class="menu-item-desc">Fresh greens, seared tuna, soft-boiled farm eggs, crisp haricots verts, and our signature dijon vinaigrette.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Salad) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="salads">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?q=80&w=600&auto=format&fit=crop" alt="Fattoush Salad" class="menu-item-img">
+                        <div class="menu-item-badge">Middle Eastern</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Fattoush Salad</h3>
+                            <span class="menu-item-price" data-price="0.782002">₹65</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span class="rating-text">(4.8)</span>
+                        </div>
+                        <p class="menu-item-desc">A vibrant Lebanese salad with mixed greens, crispy toasted pita bread, radishes, tomatoes, and a zesty sumac vinaigrette.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Salad) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="salads">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?q=80&w=600&auto=format&fit=crop" alt="Beetroot Salad" class="menu-item-img">
+                        <div class="menu-item-badge">Healthy</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Beetroot Salad</h3>
+                            <span class="menu-item-price" data-price="0.90231">₹75</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(4.9)</span>
+                        </div>
+                        <p class="menu-item-desc">Earthy roasted beets served with creamy goat cheese, candied walnuts, and fresh arugula, finished with a balsamic glaze.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Salad) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="salads">
+                    <div class="menu-img-wrapper">
+                        <img src="https://www.justalittlebitofbacon.com/wp-content/uploads/2018/08/tomato-burrata-salad-for-submission.jpg" alt="Caprese Salad with Burrata" class="menu-item-img">
+                        <div class="menu-item-badge">Chef's Special</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Caprese Salad with Burrata</h3>
+                            <span class="menu-item-price" data-price="1.022618">₹85</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(5.0)</span>
+                        </div>
+                        <p class="menu-item-desc">Creamy fresh burrata cheese over ripe heirloom tomatoes, torn basil leaves, and a drizzle of rich extra virgin olive oil.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item 9 (Pizza & Burger) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="pizza-burger">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=600&auto=format&fit=crop" alt="Truffle Mushroom Burger" class="menu-item-img">
+                        <div class="menu-item-badge">Chef's Special</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Truffle Mushroom Burger</h3>
+                            <span class="menu-item-price" data-price="1.792589">₹149</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(5.0)</span>
+                        </div>
+                        <p class="menu-item-desc">Wagyu beef patty, wild mushroom ragout, truffle aioli, and melted brie on a toasted brioche bun.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Pizza) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="pizza-burger">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?q=80&w=600&auto=format&fit=crop" alt="Veg Pizza" class="menu-item-img">
+                        <div class="menu-item-badge">Classic</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Classic Veg Pizza</h3>
+                            <span class="menu-item-price" data-price="1.672281">₹139</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span class="rating-text">(4.6)</span>
+                        </div>
+                        <p class="menu-item-desc">Hand-tossed crust topped with rich tomato sauce, mozzarella cheese, and fresh garden vegetables.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Pizza) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="pizza-burger">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=600&auto=format&fit=crop" alt="Non Veg Pizza" class="menu-item-img">
+                        <div class="menu-item-badge">Popular</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Meat Lover's Pizza</h3>
+                            <span class="menu-item-price" data-price="1.744466">₹145</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(4.9)</span>
+                        </div>
+                        <p class="menu-item-desc">Wood-fired crust loaded with premium pepperoni, sausage, ham, and a blend of savory cheeses.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Pizza) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="pizza-burger">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1573821663912-569905455b1c?q=80&w=600&auto=format&fit=crop" alt="Cheese Pizza" class="menu-item-img">
+                        <div class="menu-item-badge">Bestseller</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Four Cheese Margherita</h3>
+                            <span class="menu-item-price" data-price="1.551973">₹129</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(4.8)</span>
+                        </div>
+                        <p class="menu-item-desc">A delightful blend of mozzarella, parmesan, provolone, and gorgonzola on a crisp crust.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Burger) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="pizza-burger">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1520072959219-c595dc870360?q=80&w=600&auto=format&fit=crop" alt="Veg Burger" class="menu-item-img">
+                        <div class="menu-item-badge">Healthy</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Crispy Veg Burger</h3>
+                            <span class="menu-item-price" data-price="1.431665">₹119</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span class="rating-text">(4.5)</span>
+                        </div>
+                        <p class="menu-item-desc">A hearty vegetable patty, crisp lettuce, fresh tomatoes, and our signature vegan mayo.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Burger) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="pizza-burger">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?q=80&w=600&auto=format&fit=crop" alt="Non Veg Burger" class="menu-item-img">
+                        <div class="menu-item-badge">Hearty</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Classic Beef Burger</h3>
+                            <span class="menu-item-price" data-price="1.624158">₹135</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(4.9)</span>
+                        </div>
+                        <p class="menu-item-desc">Juicy Angus beef patty, crispy bacon, cheddar cheese, and house sauce on a sesame seed bun.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Burger) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="pizza-burger">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=600&auto=format&fit=crop" alt="Grilled Burger" class="menu-item-img">
+                        <div class="menu-item-badge">Smoky Flavor</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Smoky Grilled Chicken Burger</h3>
+                            <span class="menu-item-price" data-price="1.744466">₹145</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span class="rating-text">(4.7)</span>
+                        </div>
+                        <p class="menu-item-desc">Fire-grilled chicken breast glazed in BBQ sauce, topped with crunchy coleslaw and pickles.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Pizza & Burger) - Avocado Toast -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="pizza-burger">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?q=80&w=600&auto=format&fit=crop" alt="Avocado Toast" class="menu-item-img">
+                        <div class="menu-item-badge">Healthy</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Avocado Toast</h3>
+                            <span class="menu-item-price" data-price="1.311357">₹109</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(4.9)</span>
+                        </div>
+                        <p class="menu-item-desc">Creamy smashed avocado on artisan sourdough, topped with cherry tomatoes, microgreens, and a drizzle of chili oil.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Pizza & Burger) - Grilled Cheese Sandwich -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="pizza-burger">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?q=80&w=600&auto=format&fit=crop" alt="Grilled Cheese Sandwich" class="menu-item-img">
+                        <div class="menu-item-badge">Comfort Food</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Grilled Cheese Sandwich</h3>
+                            <span class="menu-item-price" data-price="1.383542">₹115</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span class="rating-text">(4.7)</span>
+                        </div>
+                        <p class="menu-item-desc">Golden-toasted sourdough loaded with melted cheddar, gruyère, and mozzarella, served with a side of tomato soup.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item 10 (Juices) -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="juices">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?q=80&w=600&auto=format&fit=crop" alt="Radiance Cold-Pressed Juice" class="menu-item-img">
+                        <div class="menu-item-badge">Organic</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Radiance Cold-Pressed Juice</h3>
+                            <span class="menu-item-price" data-price="1.191049">₹99</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span class="rating-text">(4.7)</span>
+                        </div>
+                        <p class="menu-item-desc">Cold-pressed organic orange, carrot, ginger, and turmeric. The perfect immune-boosting refreshment.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Juices) - Mojito -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="juices">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1551538827-9c037cb4f32a?q=80&w=600&auto=format&fit=crop" alt="Mojito" class="menu-item-img">
+                        <div class="menu-item-badge">Refreshing</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Classic Mojito</h3>
+                            <span class="menu-item-price" data-price="1.191049">₹99</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(4.9)</span>
+                        </div>
+                        <p class="menu-item-desc">Fresh muddled mint leaves, zesty lime, sparkling soda, and a touch of cane sugar served over crushed ice.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Juices) - Mocha Float -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="juices">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?q=80&w=600&auto=format&fit=crop" alt="Mocha Float" class="menu-item-img">
+                        <div class="menu-item-badge">Indulgent</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Mocha Float</h3>
+                            <span class="menu-item-price" data-price="1.191049">₹99</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span class="rating-text">(4.7)</span>
+                        </div>
+                        <p class="menu-item-desc">Rich espresso blended with dark chocolate, topped with a scoop of vanilla bean ice cream and whipped cream.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Juices) - Lime Juice -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="juices">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?q=80&w=600&auto=format&fit=crop" alt="Fresh Lime Juice" class="menu-item-img">
+                        <div class="menu-item-badge">Classic</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Fresh Lime Juice</h3>
+                            <span class="menu-item-price" data-price="1.191049">₹99</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(4.8)</span>
+                        </div>
+                        <p class="menu-item-desc">Freshly squeezed lime juice with a hint of rock salt and mint, served chilled for the perfect thirst quencher.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Juices) - Sweet Lassi -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="juices">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1626200419199-391ae4be7a41?q=80&w=600&auto=format&fit=crop" alt="Sweet Lassi" class="menu-item-img">
+                        <div class="menu-item-badge">Traditional</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Sweet Lassi</h3>
+                            <span class="menu-item-price" data-price="1.191049">₹99</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span class="rating-text">(4.6)</span>
+                        </div>
+                        <p class="menu-item-desc">Creamy yogurt blended with sugar, cardamom, and a touch of rose water, topped with crushed pistachios.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Juices) - Mango Lassi -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="juices">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1527661591475-527312dd65f5?q=80&w=600&auto=format&fit=crop" alt="Mango Lassi" class="menu-item-img">
+                        <div class="menu-item-badge">Tropical</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Mango Lassi</h3>
+                            <span class="menu-item-price" data-price="1.191049">₹99</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(4.9)</span>
+                        </div>
+                        <p class="menu-item-desc">Luscious Alphonso mango pulp swirled with thick yogurt and a dash of saffron, served ice cold.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Juices) - Oreo Shake -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="juices">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1541658016709-82535e94bc69?q=80&w=600&auto=format&fit=crop" alt="Oreo Shake" class="menu-item-img">
+                        <div class="menu-item-badge">Bestseller</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Oreo Shake</h3>
+                            <span class="menu-item-price" data-price="1.191049">₹99</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(5.0)</span>
+                        </div>
+                        <p class="menu-item-desc">Thick and creamy milkshake blended with crushed Oreo cookies, vanilla ice cream, and topped with whipped cream.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Juices) - KitKat Shake -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="juices">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1577805947697-89e18249d767?q=80&w=600&auto=format&fit=crop" alt="KitKat Shake" class="menu-item-img">
+                        <div class="menu-item-badge">Indulgent</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">KitKat Shake</h3>
+                            <span class="menu-item-price" data-price="1.191049">₹99</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span class="rating-text">(4.8)</span>
+                        </div>
+                        <p class="menu-item-desc">Chocolate milkshake loaded with crunchy KitKat pieces, drizzled with chocolate sauce and caramel swirl.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+                <!-- Menu Item (Juices) - Classic Milkshake -->
+                <div class="menu-item-card glass-card scroll-reveal fade-up" data-category="juices">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1568901839119-631418a3910d?q=80&w=600&auto=format&fit=crop" alt="Classic Milkshake" class="menu-item-img">
+                        <div class="menu-item-badge">Classic</div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Classic Milkshake</h3>
+                            <span class="menu-item-price" data-price="1.191049">₹99</span>
+                        </div>
+                        <div class="rating-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="rating-text">(4.7)</span>
+                        </div>
+                        <p class="menu-item-desc">Smooth and velvety vanilla milkshake made with premium ice cream and fresh whole milk, a timeless delight.</p>
+                        <button class="menu-order-btn">Add to Cart <i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo"><span class="accent-text">The</span> French Door</a>
+                    <p class="footer-tagline">Crafting moments of pure, luxury culinary devotion. Bakers and Roasters of world-class single origins and AOP-certified pastries.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>The French Door</h4>
+                    <ul>
+                        <li><a href="about.html">Our Legacy</a></li>
+                        <li><a href="menu.html">Menu Canvas</a></li>
+                        <li><a href="featured.html">Featured Selection</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Reservations</h4>
+                    <ul>
+                        <li><a href="reservation.html">Book Table</a></li>
+                        <li><a href="reservation.html">Private Occasions</a></li>
+                        <li><a href="about.html">Chemistry & Quality</a></li>
+                        <li><a href="reviews.html">Guest Whispers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter Subscription</h4>
+                    <p>Subscribe to receive news on rare micro-lot espresso releases and exclusive bakery tastings.</p>
+                    <form id="newsletterForm" class="newsletter-form" novalidate>
+                        <div class="newsletter-input-box">
+                            <input type="email" id="newsEmail" placeholder="Enter your email" required>
+                            <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+                        </div>
+                        <span class="news-status" id="newsStatus"></span>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 French Door Luxury Cafe & Boulangerie. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Cart Sidebar Drawer -->
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-drawer-overlay" id="cartOverlay"></div>
+        <div class="cart-drawer-content glass-card">
+            <div class="cart-drawer-header">
+                <h3>Your Cart</h3>
+                <button class="cart-close-btn" id="cartCloseBtn" aria-label="Close Cart">&times;</button>
+            </div>
+            <div class="cart-drawer-items" id="cartItemsList">
+                <!-- Dynamic Items Go Here -->
+                <div class="cart-empty-message">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <p>Your cart is empty</p>
+                </div>
+            </div>
+            <div class="cart-drawer-footer">
+                <div class="cart-total-row">
+                    <span>Total:</span>
+                    <span id="cartTotalValue">$0.00</span>
+                </div>
+                <button class="btn-primary cart-checkout-btn" id="cartCheckoutBtn">Checkout Order</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>

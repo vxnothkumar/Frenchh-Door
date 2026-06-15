@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The French Door </title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Indulge in a premium culinary journey at French Door Cafe & Boulangerie. Handcrafted artisan coffee, golden croissants, and luxury pastries served in an atmosphere of refined elegance. Book your table today.">
+    <meta name="keywords" content="luxury cafe, premium bakery, artisan coffee, french pastries, croissant, espresso bar, table reservation, fine desserts">
+    <meta name="author" content="French Door">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="French Door | Premium Cafe & Boulangerie">
+    <meta property="og:description" content="Indulge in handcrafted artisan coffee and luxury pastries. Experience refinement at French Door.">
+    <meta property="og:image" content="download (1).jpg">
+    <meta property="og:url" content="./">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Modern Premium Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+            <div class="logo-animation">
+                <span class="logo-word-1">The French   </span><span class="logo-word-2">Door</span>
+            </div>
+            <div class="preloader-line-container">
+                <div class="preloader-line"></div>
+            </div>
+            <div class="preloader-percentage">0%</div>
+        </div>
+    </div>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <!-- Sticky Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo-brand" id="navLogo">
+                <span class="accent-text">French </span> Door
+            </a>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="menu.html" class="nav-link">Menu</a></li>
+                <li><a href="featured.html" class="nav-link">Featured</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="reviews.html" class="nav-link">Reviews</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="nav-btn-wrapper">
+                    <a href="reservation.html" class="nav-btn">Reserve a Table</a>
+                </li>
+            </ul>
+            
+            <div class="nav-actions">
+                <div class="currency-wrapper">
+                    <i class="fa-solid fa-globe currency-icon"></i>
+                    <select id="currencySelector" class="currency-select">
+                        <option value="USD">USD $</option>
+                        <option value="EUR">EUR €</option>
+                        <option value="GBP">GBP £</option>
+                        <option value="INR">INR ₹</option>
+                        <option value="JPY">JPY ¥</option>
+                    </select>
+                </div>
+                
+                <!-- Cart Toggle Button -->
+                <button class="cart-toggle-btn" id="cartToggle" aria-label="Open Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Dark/Light Mode">
+                    <i class="fa-solid fa-moon dark-icon"></i>
+                    <i class="fa-solid fa-sun light-icon"></i>
+                </button>
+                
+                <!-- Mobile Hamburger Button -->
+                <button class="hamburger" id="hamburger" aria-label="Toggle Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <!-- Reservation Form Section -->
+    <section class="reservation-section section-padding" id="reservation">
+        <div class="container">
+            <div class="reservation-card glass-card scroll-reveal fade-up">
+                <div class="reservation-grid">
+                    <div class="reservation-info-pane">
+                        <span class="section-tag invert">Exclusive Table Booking</span>
+                        <h2 class="reservation-heading">Secure Your French Door</h2>
+                        <p class="reservation-para">Due to limited seating and specialized brewing cycles, we recommend reserving your table at least 24 hours in advance. Weekend dining slots close rapidly.</p>
+                        
+                        <div class="reserve-rules">
+                            <div class="rule-item">
+                                <i class="fa-solid fa-clock"></i>
+                                <div>
+                                    <h5>Grace Period</h5>
+                                    <p>Reservations are held for a maximum of 15 minutes.</p>
+                                </div>
+                            </div>
+                            <div class="rule-item">
+                                <i class="fa-solid fa-user-group"></i>
+                                <div>
+                                    <h5>Private Events</h5>
+                                    <p>Contact our concierge for gatherings exceeding 8 guests.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="reservation-form-pane">
+                        <form id="reservationForm" class="reserve-form" novalidate>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="resName">Your Full Name</label>
+                                    <div class="input-wrapper">
+                                        <i class="fa-solid fa-user"></i>
+                                        <input type="text" id="resName" placeholder="e.g., Arthur Pendragon" required>
+                                    </div>
+                                    <span class="error-msg" id="nameError">Name is required</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="resEmail">Email Address</label>
+                                    <div class="input-wrapper">
+                                        <i class="fa-solid fa-envelope"></i>
+                                        <input type="email" id="resEmail" placeholder="name@domain.com" required>
+                                    </div>
+                                    <span class="error-msg" id="emailError">Please enter a valid email</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="resPhone">Phone Number</label>
+                                    <div class="input-wrapper">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <input type="tel" id="resPhone" placeholder="+1 (555) 019-2834" required>
+                                    </div>
+                                    <span class="error-msg" id="phoneError">Valid phone number is required</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="resGuests">Number of Guests</label>
+                                    <div class="input-wrapper select-wrapper">
+                                        <i class="fa-solid fa-users"></i>
+                                        <select id="resGuests" required>
+                                            <option value="" disabled selected>Select Guests</option>
+                                            <option value="1">1 Person</option>
+                                            <option value="2">2 Guests</option>
+                                            <option value="3">3 Guests</option>
+                                            <option value="4">4 Guests</option>
+                                            <option value="5-8">5 to 8 Guests</option>
+                                        </select>
+                                    </div>
+                                    <span class="error-msg" id="guestsError">Please select number of guests</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="resDate">Preferred Date</label>
+                                    <div class="input-wrapper">
+                                        <i class="fa-solid fa-calendar-days"></i>
+                                        <input type="date" id="resDate" required>
+                                    </div>
+                                    <span class="error-msg" id="dateError">Please choose a date</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="resTime">Preferred Time</label>
+                                    <div class="input-wrapper select-wrapper">
+                                        <i class="fa-solid fa-clock"></i>
+                                        <select id="resTime" required>
+                                            <option value="" disabled selected>Select Time Slot</option>
+                                            <option value="morning">Morning Breakfast (08:00 - 11:30)</option>
+                                            <option value="afternoon">Afternoon Tea & Pastry (12:00 - 16:30)</option>
+                                            <option value="evening">Sunset Espresso Tasting (17:00 - 21:00)</option>
+                                        </select>
+                                    </div>
+                                    <span class="error-msg" id="timeError">Please select a time slot</span>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group full-width">
+                                <label for="resRequests">Special Requests (Allergies, seating placement, etc.)</label>
+                                <textarea id="resRequests" rows="3" placeholder="Let us know how we can tailor your experience..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn-primary full-width" id="resSubmitBtn">
+                                <span class="btn-text">Confirm My Table</span>
+                                <span class="btn-spinner hidden"><i class="fa-solid fa-circle-notch fa-spin"></i> Processing</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Reservation Success Modal -->
+    <div class="modal-overlay" id="successModal">
+        <div class="success-modal glass-card">
+            <div class="modal-success-icon"><i class="fa-solid fa-circle-check"></i></div>
+            <h3>Reservation Confirmed!</h3>
+            <p>Your table has been reserved successfully.</p>
+            <div class="modal-details-box">
+                <p><strong>Guest Name:</strong> <span id="modalValName">-</span></p>
+                <p><strong>Date & Slot:</strong> <span id="modalValDate">-</span></p>
+                <p><strong>Table Reference:</strong> <span class="ref-code" id="modalValRef">#LA-29574</span></p>
+            </div>
+            <button class="btn-primary" id="modalCloseBtn">OK</button>
+        </div>
+    </div>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo"><span class="accent-text">The</span> French Door</a>
+                    <p class="footer-tagline">Crafting moments of pure, luxury culinary devotion. Bakers and Roasters of world-class single origins and AOP-certified pastries.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>The French Door</h4>
+                    <ul>
+                        <li><a href="about.html">Our Legacy</a></li>
+                        <li><a href="menu.html">Menu Canvas</a></li>
+                        <li><a href="featured.html">Featured Selection</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Reservations</h4>
+                    <ul>
+                        <li><a href="reservation.html">Book Table</a></li>
+                        <li><a href="reservation.html">Private Occasions</a></li>
+                        <li><a href="about.html">Chemistry & Quality</a></li>
+                        <li><a href="reviews.html">Guest Whispers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter Subscription</h4>
+                    <p>Subscribe to receive news on rare micro-lot espresso releases and exclusive bakery tastings.</p>
+                    <form id="newsletterForm" class="newsletter-form" novalidate>
+                        <div class="newsletter-input-box">
+                            <input type="email" id="newsEmail" placeholder="Enter your email" required>
+                            <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+                        </div>
+                        <span class="news-status" id="newsStatus"></span>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 French Door Luxury Cafe & Boulangerie. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Cart Sidebar Drawer -->
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-drawer-overlay" id="cartOverlay"></div>
+        <div class="cart-drawer-content glass-card">
+            <div class="cart-drawer-header">
+                <h3>Your Cart</h3>
+                <button class="cart-close-btn" id="cartCloseBtn" aria-label="Close Cart">&times;</button>
+            </div>
+            <div class="cart-drawer-items" id="cartItemsList">
+                <!-- Dynamic Items Go Here -->
+                <div class="cart-empty-message">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <p>Your cart is empty</p>
+                </div>
+            </div>
+            <div class="cart-drawer-footer">
+                <div class="cart-total-row">
+                    <span>Total:</span>
+                    <span id="cartTotalValue">$0.00</span>
+                </div>
+                <button class="btn-primary cart-checkout-btn" id="cartCheckoutBtn">Checkout Order</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
